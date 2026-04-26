@@ -1,0 +1,13 @@
+# SimpleCNNGRU — Raspberry Pi deployment dependencies
+# Install: pip install -r requirements.txt
+#
+# Tested on:
+#   RPi 4B (4 GB), Raspberry Pi OS 64-bit (Bookworm)
+#   Python 3.11
+#
+# PyTorch for ARM64 — install from pip (official wheel since 2.0):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
